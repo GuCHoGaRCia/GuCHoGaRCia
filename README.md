@@ -27,13 +27,19 @@ del repositorio.
 👉 **[Ver el showcase público](https://github.com/GuCHoGaRCia/enjunin-motors)**
 — descripción, stack y capturas.
 -->
+<!--
 ## 📊 Actividad en Git
 
 <p align="center">
   <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=GuCHoGaRCia&show_icons=true&include_all_commits=true&hide_border=true&hide_rank=true" />
   <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuCHoGaRCia&layout=compact&hide_border=true" />
 </p>
+-->
+## 📊 GitHub Activity
 
+![GitHub contributions 3D](./profile-3d-contrib/profile-green-animate.svg)
+
+![GitHub Metrics](./metrics.svg)
 <p align="center">
   <img height="16" alt="PHP" src="https://img.shields.io/badge/-777BB4?logo=php&logoColor=white&style=flat" /> PHP
   &nbsp;·&nbsp;
