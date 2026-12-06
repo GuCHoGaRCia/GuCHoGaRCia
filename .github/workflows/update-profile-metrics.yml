@@ -8,13 +8,19 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-visuals-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
 
       - name: Generate metrics
         uses: lowlighter/metrics@latest
@@ -33,10 +39,19 @@ jobs:
           plugin_languages_details: percentage
           plugin_languages_threshold: 2%
 
-      - name: Commit metrics
+      - name: Generate 3D contribution graph
+        uses: yoshi389111/github-profile-3d-contrib@latest
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+
+      - name: Commit and push generated files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add metrics.svg
-          git diff --cached --quiet || git commit -m "chore: update profile metrics"
-          git push
+          git add metrics.svg profile-3d-contrib/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update profile visuals"
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            git push
+          fi
