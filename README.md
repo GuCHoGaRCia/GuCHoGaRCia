@@ -43,15 +43,17 @@ del repositorio.
 <!--
 ![GitHub Metrics](./metrics.svg)
 -->
-## 📊 Opciones de actividad
-
+## 📊 Actividad / Contribuciones
+<!--
 ### 1. Actividad reciente — últimos 31 días
 ![Actividad reciente](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=GuCHoGaRCia&theme=react-dark)
+-->
 <!--
 ### 2. Contribuciones 3D — estático
 ![Contribuciones 3D, estático](./profile-3d-contrib/profile-green.svg)
--->
+
 ### 3. Contribuciones 3D — animado
+-->
 ![Contribuciones 3D, animado](./profile-3d-contrib/profile-green-animate.svg)
 <p align="center">
   <img height="16" alt="PHP" src="https://img.shields.io/badge/-777BB4?logo=php&logoColor=white&style=flat" /> PHP
