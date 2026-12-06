@@ -47,10 +47,10 @@ del repositorio.
 
 ### 1. Actividad reciente — últimos 31 días
 ![Actividad reciente](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=GuCHoGaRCia&theme=react-dark)
-
+<!--
 ### 2. Contribuciones 3D — estático
 ![Contribuciones 3D, estático](./profile-3d-contrib/profile-green.svg)
-
+-->
 ### 3. Contribuciones 3D — animado
 ![Contribuciones 3D, animado](./profile-3d-contrib/profile-green-animate.svg)
 <p align="center">
