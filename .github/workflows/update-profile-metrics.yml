@@ -19,7 +19,7 @@ jobs:
       - name: Generate metrics
         uses: lowlighter/metrics@latest
         with:
-          filename: imagenes/metrics.svg
+          filename: metrics.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           user: GuCHoGaRCia
           template: classic
@@ -37,6 +37,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add imagenes/metrics.svg
+          git add metrics.svg
           git diff --cached --quiet || git commit -m "chore: update profile metrics"
           git push
