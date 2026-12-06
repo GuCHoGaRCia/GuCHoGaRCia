@@ -38,8 +38,9 @@ del repositorio.
 ## 📊 GitHub Activity
 
 ![GitHub contributions 3D](./profile-3d-contrib/profile-green-animate.svg)
-
+<!--
 ![GitHub Metrics](./metrics.svg)
+-->
 <p align="center">
   <img height="16" alt="PHP" src="https://img.shields.io/badge/-777BB4?logo=php&logoColor=white&style=flat" /> PHP
   &nbsp;·&nbsp;
