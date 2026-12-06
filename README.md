@@ -35,9 +35,11 @@ del repositorio.
   <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GuCHoGaRCia&layout=compact&hide_border=true" />
 </p>
 -->
+<!--
 ## 📊 GitHub Activity
 
 ![GitHub contributions 3D](./profile-3d-contrib/profile-green-animate.svg)
+-->
 <!--
 ![GitHub Metrics](./metrics.svg)
 -->
